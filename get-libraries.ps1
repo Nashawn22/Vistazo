@@ -2,7 +2,7 @@
 #   libmpv-2.dll  video and audio   https://github.com/shinchiro/mpv-winbuild-cmake
 #   pdfium.dll    PDF               https://github.com/bblanchon/pdfium-binaries
 # Old mpv builds disappear from that page with time. For another one, take the
-# mpv-dev-x86_64-*.7z of any release and put its libmpv-2.dll next to Vistazo.exe.
+# mpv-dev-x86_64-*.7z of any release and put its libmpv-2.dll next to vistazo.exe.
 param([string]$Destination = (Join-Path $PSScriptRoot 'dist'))
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'

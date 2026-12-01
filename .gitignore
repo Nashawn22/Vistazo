@@ -1,7 +1,4 @@
-bin/
-obj/
+target/
 dist/
 *.dll
 *.exe
-*.user
-.vs/
